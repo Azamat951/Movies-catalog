@@ -1,0 +1,31 @@
+body {
+      padding-left: 340px;
+      padding-top: 24px;
+      background-color: #f9f9f9;
+    }
+    .movie-card img { height: 200px; object-fit: cover; }
+    .bookmark-list .list-group-item { display:flex; justify-content:space-between; align-items:center; }
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 320px;
+      height: 100vh;
+      overflow-y: auto;
+      background: #fff;
+      border-right: 1px solid #ddd;
+      padding: 24px;
+      z-index: 1000;
+    }
+    .results-info { min-height: 56px; }
+    #pagination {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff;
+      padding: 8px 16px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      z-index: 1000;
+    }
